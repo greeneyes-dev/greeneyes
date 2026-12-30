@@ -1,0 +1,50 @@
+/*
+ * SPDX-License-Identifier: AGPL-3.0-or-later
+ * @preserve
+ */
+
+@import "../bespokables/base-telemetry-widget.config-tab.css";
+@import "../bespokables/base-telemetry-widget.raw-tab.css";
+@import "../bespokables/base-telemetry-widget.alert-overlay.css";
+
+.base-telemetry-widget {
+    box-sizing: border-box;
+}
+
+.base-telemetry-widget__content-header {
+    position: relative;
+    width: 100%;
+    height: calc(1.2em + var(--app-padding) * 2);
+}
+
+.base-telemetry-widget__content-body {
+    position: relative;
+    width: 100%;
+    height: calc(100% - (1.2em + var(--app-padding) * 2));
+}
+
+.base-telemetry-widget__title-elem {
+    position: relative;
+    float: left;
+    display: inline-block;
+    font-weight: bold;
+}
+
+.base-telemetry-widget__status-readout {
+    position: relative;
+    float: right;
+    display: inline-block;
+    margin-right: var(--app-padding);
+    margin-top: var(--app-padding);
+    padding: calc(var(--app-padding) / 2);
+    background-color: var(--app-green);
+    color: var(--bg-color);
+    font-weight: bold;
+}
+
+.base-telemetry-widget__status-readout:empty {
+    display: none;
+}
+
+
+

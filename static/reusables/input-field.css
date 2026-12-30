@@ -1,0 +1,106 @@
+/*
+ * SPDX-License-Identifier: AGPL-3.0-or-later
+ * @preserve
+ */
+
+.input-field {
+    position: relative;
+    display: inline-block;
+    width: fit-content;
+    padding: 0;
+    margin: 0;
+}
+
+.input-field__title {
+    display: inline-block;
+    border: 1px solid var(--app-green);
+    background-color: var(--app-green);
+    color: var(--bg-color);
+    padding: var(--app-padding);
+    margin: 0;
+}
+
+.input-field--minimal .input-field__title {
+    background-color: transparent;
+    color: var(--app-green);
+    padding: calc(var(--app-padding) / 2);
+    border: 0;
+    font-weight: normal;
+}
+
+.input-field__title--error {
+    background-color: var(--destructive-color);
+    border-color: var(--destructive-color);
+}
+
+.input-field__field {
+    appearance: none;
+    all: unset;
+    font: inherit;
+    display: inline-block;
+    min-width: 4ch;
+    max-width: 50%;
+    height: fit-content;
+    background-color: transparent;
+    color: var(--app-green);
+    border: 1px solid var(--app-green);
+    padding: var(--app-padding);
+    text-align: center;
+    margin: 0;
+}
+
+.input-field--minimal .input-field__field {
+    padding: calc(var(--app-padding) / 2 - 1px);
+    font-weight: normal;
+    min-width: 0;
+    border: 1px solid transparent;
+}
+
+.input-field__field--error {
+    color: var(--destructive-color);
+    border-color: var(--destructive-color);
+}
+
+.input-field__field:focus, .input-field__field:hover {
+    border: 1px solid var(--app-green);
+}
+
+
+.input-field__validation-message {
+    display: block;
+    color: var(--destructive-color);
+    padding-top: calc(var(--app-padding) / 2);
+    margin: 0;
+}
+
+.input-field__button:hover {
+    color: var(--bg-color);
+    background-color: var(--app-green);
+}
+
+.input-field__list {
+    display: block;
+    min-width: fit-content;
+    max-height: 300px;
+    overflow-y: auto;
+    border-color: var(--app-green);
+    border-top-width: 0;
+    border-left-width: 1px;
+    border-right-width: 1px;
+    border-bottom-width: 1px;
+    border-style: solid;
+    margin: 0;
+    padding: 0;
+}
+
+.input-field__list__item {
+    background-color: transparent;
+    color: var(--app-green);
+    padding: var(--app-padding);
+    cursor: pointer;
+}
+
+.input-field__list__item:hover {
+    color: var(--bg-color);
+    background-color: var(--app-green);
+}

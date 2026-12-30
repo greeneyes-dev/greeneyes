@@ -1,0 +1,14 @@
+/*
+ * SPDX-License-Identifier: AGPL-3.0-or-later
+ * @preserve
+ */
+
+.draggable-view { }
+
+.draggable-view__drag-handle {
+    cursor: move;
+}
+
+.draggable-view__drag-handle--disabled {
+    cursor: auto;
+}

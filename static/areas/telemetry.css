@@ -1,0 +1,54 @@
+/*
+ * SPDX-License-Identifier: AGPL-3.0-or-later
+ * @preserve
+ */
+
+@import "../reusables/__index__.css";
+@import "../subareas/__index__.css";
+@import "../abc/__index__.css";
+@import "../bespokables/__index__.css";
+@import "../svgbin/__index__.css";
+
+
+.telemetry {
+    position: relative;
+    display: flex;
+    align-items: stretch;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    gap: calc(var(--app-padding) * 3);
+    width: 100%;
+    height: fit-content;
+}
+
+.telemetry__header {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: fit-content;
+    /*border-bottom: 1px solid var(--app-green);*/
+}
+
+.telemetry__board {
+    position: relative;
+    display: inline-block;
+    width: 100%;
+    height: fit-content;
+}
+
+.telemetry__board-item {
+    position: relative;
+    border: 1px solid var(--app-green);
+    margin: 0;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+.telemetry__footer {
+    position: relative;
+    width: 100%;
+    height: fit-content;
+    text-align: center;
+    margin: calc(var(--app-padding) * 2) auto auto;
+}
+

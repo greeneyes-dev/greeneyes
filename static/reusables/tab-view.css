@@ -1,0 +1,102 @@
+/*
+ * SPDX-License-Identifier: AGPL-3.0-or-later
+ * @preserve
+ */
+
+/*.tab-view {*/
+/*    display: block;*/
+/*    overflow-y: auto;*/
+/*    padding: 0;*/
+/*    background-color: transparent;*/
+/*    border: 1px solid var(--app-green);*/
+/*}*/
+
+/*.tab-view__header {*/
+/*    abs_pos: sticky;*/
+/*    display: block;*/
+/*    top: 0;*/
+/*    z-index: 10;*/
+/*    rel_width: 100%;*/
+/*    rel_height: fit-content;*/
+/*    padding: 0;*/
+/*    margin-top: 0;*/
+/*    margin-left: 0;*/
+/*    margin-bottom: var(--app-padding);*/
+/*    margin-right: 0;*/
+/*    background-color: var(--app-green);*/
+/*}*/
+
+.tab-view {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    overflow: hidden;
+    padding: 0;
+    background-color: transparent;
+    border: 1px solid var(--app-green);
+}
+
+.tab-view__header {
+    z-index: 10;
+    flex-shrink: 0;
+    width: 100%;
+    height: fit-content;
+    padding: 0;
+    background-color: var(--app-green);
+    margin-right: 0;
+}
+
+.tab-view__content-view {
+    box-sizing: border-box;
+    position: relative;
+    flex-grow: 1;
+    min-height: 0;
+    width: 100%;
+    background-color: transparent;
+    overflow-y: auto;
+    align-items: flex-start;
+}
+
+.tab-view__title {
+    position: relative;
+    display: inline-block;
+    padding: calc(var(--app-padding) / 2);
+    color: var(--bg-color);
+    margin: 0;
+    background-color: transparent;
+}
+
+.tab-view__expand-button {
+    position: relative;
+    display: inline-block;
+    float: right;
+    padding: calc(var(--app-padding) / 2);
+    padding-right: var(--app-padding);
+    color: var(--bg-color);
+    background-color: transparent;
+    border: none;
+    margin: 0;
+    cursor: pointer;
+}
+
+.tab-view__expand-button:hover {
+    text-decoration: underline;
+}
+
+.tab-view__close-button {
+    position: relative;
+    display: inline-block;
+    float: right;
+    padding: calc(var(--app-padding) / 2);
+    padding-right: var(--app-padding);
+    color: var(--bg-color);
+    background-color: transparent;
+    border: none;
+    margin: 0;
+    cursor: pointer;
+}
+
+.tab-view__close-button:hover {
+    text-decoration: underline;
+}

@@ -1,0 +1,83 @@
+/*
+ * SPDX-License-Identifier: AGPL-3.0-or-later
+ * @preserve
+ */
+
+@import "../subareas/tw-line-graph.css";
+@import "../subareas/tw-stack.css";
+
+.telemetry-widget__status-readout {
+    position: absolute;
+    display: block;
+    top: calc(var(--app-padding) / 1);
+    right: calc(var(--app-padding) / 1);
+    padding: calc(var(--app-padding) / 2);
+    background-color: var(--app-green);
+    color: var(--bg-color);
+    font-weight: bold;
+}
+
+.telemetry-widget__status-readout:empty {
+    display: none;
+}
+
+.telemetry-widget__panel__sect-heading {
+    position: relative;
+    padding: var(--app-padding);
+    display: block;
+    max-width: calc(100% - var(--app-padding) * 2);
+    margin: 0 0 var(--app-padding);
+}
+
+.telemetry-widget__alert-container {
+    display: block;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    height: fit-content;
+    width: fit-content;
+    max-width: 75%;
+    max-height: 75%;
+    transform: translate(-50%, -50%);
+    padding: var(--app-padding);
+}
+
+.telemetry-widget__alert-icon {
+    display: block;
+    position: relative;
+    height: 64px;
+    width: 64px;
+    margin: auto;
+}
+
+.telemetry-widget__alert-title {
+    display: block;
+    position: relative;
+    width: 100%;
+    margin: 5px 0;
+    text-align: center;
+    color: var(--fg-color);
+    font-weight: bold;
+}
+
+.telemetry-widget__alert-message {
+    display: block;
+    position: relative;
+    width: 100%;
+    text-align: center;
+    color: var(--fg-color);
+    padding: var(--app-padding);
+    margin-bottom: 0;
+    box-sizing: border-box;
+}
+
+.telemetry-widget__alert-help {
+    display: block;
+    position: relative;
+    width: 100%;
+    text-align: center;
+    color: dimgray;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}

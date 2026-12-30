@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Telemetry</title>
+
+    <!-- Static DOM destinations for dynamic asset injection -->
+    <link rel="icon" id="ge-favicon" href="/static/favicon.ico">
+    <link rel="stylesheet" id="ge-style" href="/static/areas/__index__.css">
+</head>
+
+<body class="crt">
+
+<!-- Env var loading from IDE server -->
+<!-- {% if ENV_IDE_SERVER %} -->
+<script src="../static/env.js"></script>
+<script src="../static/areas/telemetry.bootstrap.js"></script>
+<!-- {% endif %} -->
+
+<!-- Env var loading from application server -->
+{% if not ENV_IDE_SERVER %}
+<script src="{{ url_for('static', filename='env.js') }}"></script>
+<script type="module" src="{{ url_for('static', filename='areas/telemetry.bootstrap.js') }}"></script>
+{% endif %}
+
+<footer>GREEN EYES TELEMETRY SERVER (v0.1.0-prealpha) | AGPL-3.0 License</footer>
+</body>
+</html>

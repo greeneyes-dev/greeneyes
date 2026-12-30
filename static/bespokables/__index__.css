@@ -1,0 +1,10 @@
+/*
+ * SPDX-License-Identifier: AGPL-3.0-or-later
+ * @preserve
+ */
+
+@import "base-telemetry-widget.config-tab.css";
+@import "base-telemetry-widget.raw-tab.css";
+@import "base-telemetry-widget.alert-overlay.css";
+@import "telemetry.channel-log.css";
+@import "plot2d-hud.css";

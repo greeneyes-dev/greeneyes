@@ -1,0 +1,22 @@
+/*
+ * SPDX-License-Identifier: AGPL-3.0-or-later
+ * @preserve
+ */
+
+.svg-gauge {
+
+}
+
+@keyframes oobFlashAlpha {
+    0%   { fill-opacity: 1; }
+    16%  { fill-opacity: 0; }
+    33%  { fill-opacity: 1; }
+    50%  { fill-opacity: 0; }
+    66%  { fill-opacity: 1; }
+    83%  { fill-opacity: 0; }
+    100% { fill-opacity: 1; }
+}
+
+.svg-gauge .oob-flash {
+    animation: oobFlashAlpha 0.33s;
+}

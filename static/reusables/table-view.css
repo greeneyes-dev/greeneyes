@@ -1,0 +1,76 @@
+/*
+ * SPDX-License-Identifier: AGPL-3.0-or-later
+ * @preserve
+ */
+
+.table-view {
+    position: relative;
+    display: inline-block;
+    width: fit-content;
+    max-width: 100%;
+    color: var(--app-green);
+    border-color: var(--app-green);
+    padding: 0;
+    margin: 0;
+}
+
+.table-view--error {
+    color: var(--destructive-color);
+    border-color: var(--destructive-color);
+}
+
+.table-view--warning {
+    color: var(--warning-color);
+    border-color: var(--warning-color);
+}
+
+.table-view__table {
+    border-collapse: collapse;
+    border-color: inherit;
+}
+
+.table-view__header-row {
+    background-color: transparent;
+    border-color: inherit;
+    color: inherit;
+}
+
+.table-view__header-row__cell {
+    padding: var(--app-padding);
+    border-width: 1px;
+    border-style: solid;
+    border-color: inherit;
+    border-collapse: collapse;
+}
+
+.table-view__row {
+    background-color: transparent;
+    color: inherit;
+    border-color: inherit;
+}
+
+.table-view__row__cell {
+    border-width: 1px;
+    border-style: solid;
+    border-color: inherit;
+    border-collapse: collapse;
+    padding: var(--app-padding);
+}
+
+.table-view__row__action-cell {
+
+}
+
+.table-view__row__action-cell__button {
+    color: var(--app-green);
+    padding: var(--app-padding);
+}
+
+.table-view__row__action-cell__button:hover {
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.table-view__row__action-cell__button--destructive {
+    color: var(--warning-color);
+}

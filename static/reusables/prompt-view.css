@@ -1,0 +1,58 @@
+/*
+ * SPDX-License-Identifier: AGPL-3.0-or-later
+ * @preserve
+ */
+
+.prompt-view {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    padding: 0;
+    background-color: transparent;
+    border: 1px solid var(--app-green);
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+
+.prompt-view__text {
+    position: relative;
+    display: block;
+    margin: calc(var(--app-padding) / 2);
+}
+
+.prompt-view__input_text {
+    font: inherit;
+    position: relative;
+    display: inline;
+    margin: calc(var(--app-padding) / 2);
+    caret-color: transparent;
+    word-break: break-word;
+    white-space: pre-wrap;
+    height: auto;
+    vertical-align: center;
+    align-items: flex-start; /* if flex */
+}
+
+.prompt-view__caret {
+    width: 1ch;
+    height: 1.1em;
+    background: var(--app-green);
+    position: absolute;
+    animation: prompt-view__caret--blink 1s steps(1, start) infinite;
+    pointer-events: none;
+}
+
+.prompt-view__caret--solid {
+    animation: none !important;
+    opacity: 1 !important;
+}
+
+@keyframes prompt-view__caret--blink {
+    50% {
+        opacity: 0;
+    }
+}
+
+[contenteditable]:focus {
+    outline: 0 solid transparent;
+}

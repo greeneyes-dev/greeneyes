@@ -1,0 +1,69 @@
+/*
+ * SPDX-License-Identifier: AGPL-3.0-or-later
+ * @preserve
+ */
+
+.svg-plot2d {
+    font-family: var(--app-font), monospace;
+}
+
+.svg-plot2d__axis .domain {
+    stroke: var(--app-green);
+    stroke-width: 1px;
+}
+
+.svg-plot2d__axis .tick line {
+    stroke: var(--app-green);
+    stroke-width: 1px;
+}
+
+.svg-plot2d__axis .tick text {
+    font-family: var(--app-font), monospace;
+}
+
+.svg-plot2d__grid line {
+    stroke: var(--app-green);
+    stroke-width: 1px;
+    stroke-dasharray: 1 1;
+    stroke-opacity: 0.33;
+    shape-rendering: crispEdges;
+}
+
+.svg-plot2d__plot {
+
+}
+
+.svg-plot2d__plot__line {
+
+}
+
+.svg-plot2d__plot__crosshairs {
+
+}
+
+.svg-plot2d__plot__crosshairs line {
+    stroke: var(--app-green);
+    stroke-opacity: 0.33;
+    stroke-width: 1;
+    stroke-dasharray: 4 2;
+    pointer-events: none;
+    shape-rendering: crispEdges;
+}
+
+.svg-plot2d__plot__crosshairs text {
+    fill: var(--app-green);
+    opacity: 0.5;
+    pointer-events: none;
+    font-family: inherit;
+    font-size: 10px;
+}
+
+/*.svg-plot2d__plot__line path {*/
+/*    stroke: mediumpurple;*/
+/*    stroke-width: 2px;*/
+/*    fill-opacity: 0;*/
+/*}*/
+
+/*.svg-plot2d__plot__line circle {*/
+/*    fill: mediumpurple;*/
+/*}*/

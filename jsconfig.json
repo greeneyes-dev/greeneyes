@@ -1,0 +1,14 @@
+{
+    "compilerOptions": {
+        "module": "esnext",
+        "target": "esnext",
+        "checkJs": true,
+        "baseUrl": "./",
+        "paths": {
+            "d3": ["node_modules/d3"]
+        }
+    },
+    "include": [
+        "static/**/*"
+    ]
+}

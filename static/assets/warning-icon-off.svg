@@ -1,0 +1,22 @@
+<!--
+  - SPDX-License-Identifier: AGPL-3.0-or-later
+  - @preserve
+  -->
+
+<!--
+  -->
+
+<svg width="100%" height="100%" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" fill="none">
+    <g transform="scale(0.66) translate(25, 25)">
+        <!-- Triangle -->
+        <polygon points="50,10 90,85 10,85" stroke="var(--app-green)" stroke-width="6" />
+
+        <!-- Exclamation mark line -->
+        <line x1="50" y1="40" x2="50" y2="60" stroke="var(--app-green)" stroke-width="6" stroke-linecap="square" />
+
+        <!-- Exclamation mark dot -->
+        <circle cx="50" cy="72" r="4" fill="var(--app-green)" />
+    </g>
+
+</svg>
+

@@ -1,0 +1,14 @@
+/*
+ * SPDX-License-Identifier: AGPL-3.0-or-later
+ * @preserve
+ */
+
+.plot2d-hud {
+    width: fit-content;
+    height: fit-content;
+}
+
+.plot2d-hud__item {
+    display: inline;
+    margin: var(--app-padding);
+}

@@ -1,0 +1,92 @@
+/*
+ * SPDX-License-Identifier: AGPL-3.0-or-later
+ * @preserve
+ */
+
+.resizable-view {
+    position: relative;
+}
+
+/* Shared styles for handles */
+.resizable-view__resize-handle {
+    content: '';
+    position: absolute;
+    z-index: 1;
+    background-color: transparent; /* Invisible handle */
+}
+
+.resizable-view__resize-handle--disabled {
+    cursor: default !important;
+}
+
+/* Top */
+.resizable-view__resize-handle.resizable-view__resize-handle--top {
+    top: -5px;
+    left: 5px;
+    right: 5px;
+    height: 10px;
+    cursor: ns-resize;
+}
+
+/* Bottom */
+.resizable-view__resize-handle.resizable-view__resize-handle--bottom {
+    bottom: -5px;
+    left: 5px;
+    right: 5px;
+    height: 10px;
+    cursor: ns-resize;
+}
+
+/* Left */
+.resizable-view__resize-handle.resizable-view__resize-handle--left {
+    top: 5px;
+    bottom: 5px;
+    left: -5px;
+    width: 10px;
+    cursor: ew-resize;
+}
+
+/* Right */
+.resizable-view__resize-handle.resizable-view__resize-handle--right {
+    top: 5px;
+    bottom: 5px;
+    right: -5px;
+    width: 10px;
+    cursor: ew-resize;
+}
+
+/* Top-Left Corner */
+.resizable-view__resize-handle.resizable-view__resize-handle--top-left {
+    top: -5px;
+    left: -5px;
+    width: 10px;
+    height: 10px;
+    cursor: nwse-resize;
+}
+
+/* Top-Right Corner */
+.resizable-view__resize-handle.resizable-view__resize-handle--top-right {
+    top: -5px;
+    right: -5px;
+    width: 10px;
+    height: 10px;
+    cursor: nesw-resize;
+}
+
+/* Bottom-Left Corner */
+.resizable-view__resize-handle.resizable-view__resize-handle--bottom-left {
+    bottom: -5px;
+    left: -5px;
+    width: 10px;
+    height: 10px;
+    cursor: nesw-resize;
+}
+
+/* Bottom-Right Corner */
+.resizable-view__resize-handle.resizable-view__resize-handle--bottom-right {
+    bottom: -5px;
+    right: -5px;
+    width: 10px;
+    height: 10px;
+    cursor: nwse-resize;
+}

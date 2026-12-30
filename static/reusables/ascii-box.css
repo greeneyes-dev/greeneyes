@@ -1,0 +1,24 @@
+/*
+ * SPDX-License-Identifier: AGPL-3.0-or-later
+ * @preserve
+ */
+
+.ascii-box {
+    overflow: hidden;
+    display: flex;
+    justify-content: center; /* horizontal alignment */
+    align-items: flex-end;     /* vertical alignment */
+}
+
+.ascii-box pre {
+    position: relative;
+    font-family: 'JetBrainsMono', monospace;
+    font-weight: bold;
+    line-height: 1.20;
+    white-space: pre;
+    overflow: hidden;
+    width: 100%;
+    height: auto;
+    color: var(--app-green);
+    padding: 1em
+}

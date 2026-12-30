@@ -1,0 +1,51 @@
+/*
+ * SPDX-License-Identifier: AGPL-3.0-or-later
+ * @preserve
+ */
+
+.tv-static-box {
+    /*border: 1px solid var(--app-green);*/
+    background-image: repeating-radial-gradient(
+            circle at -1500% 50%,
+            var(--bg-color),
+            var(--app-green) 0.00258px
+    );
+    background-position: center;
+    animation:
+            tv-static-box__back 7.5s linear infinite,
+            tv-static-box__jump-origin 10s steps(1, end) infinite;
+}
+
+.tv-static-box div {
+    position: relative;
+    margin: auto;
+    text-align: center;
+    width: fit-content;
+    height: fit-content;
+    max-width: 80%;
+    top: calc(50% - 1.1em - var(--app-padding) / 4);
+    color: var(--app-green);
+    background-color: var(--bg-color);
+    font-weight: normal;
+    padding: calc(var(--app-padding) / 2)
+    /*text-shadow: -1px -1px 0 var(--app-green), 1px -1px 0 var(--app-green), -1px 1px 0 var(--app-green), 1px 1px 0 var(--app-green);*/
+}
+
+@keyframes tv-static-box__back {
+    from { background-size: 100% 100%; }
+    to   { background-size: 120% 120%; }
+}
+
+@keyframes tv-static-box__jump-origin {
+    0% { background-image: repeating-radial-gradient(circle at -1500% 50%, var(--bg-color), var(--bg-color), var(--app-green) 0.00258px); }
+    10% { background-image: repeating-radial-gradient(circle at -1500% 60%, var(--bg-color), var(--bg-color), var(--app-green) 0.00258px); }
+    15% { background-image: repeating-radial-gradient(circle at -1500% 55%, var(--bg-color), var(--bg-color), var(--app-green) 0.00258px); }
+    30% { background-image: repeating-radial-gradient(circle at -1500% 40%, var(--bg-color), var(--bg-color), var(--app-green) 0.00258px); }
+    48% { background-image: repeating-radial-gradient(circle at 60% -1500%, var(--bg-color), var(--bg-color), var(--app-green) 0.00258px); }
+    50% { background-image: repeating-radial-gradient(circle at 30% 1500%, var(--bg-color), var(--bg-color), var(--app-green) 0.00258px); }
+    52% { background-image: repeating-radial-gradient(circle at 1500% 33%, var(--bg-color), var(--bg-color), var(--app-green) 0.00258px); }
+    75%{ background-image: repeating-radial-gradient(circle at 1500% 45%, var(--bg-color), var(--bg-color), var(--app-green) 0.00258px); }
+    90%{ background-image: repeating-radial-gradient(circle at 1500% 70%, var(--bg-color), var(--bg-color), var(--app-green) 0.00258px); }
+}
+
+

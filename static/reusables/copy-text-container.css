@@ -1,0 +1,37 @@
+/*
+ * SPDX-License-Identifier: AGPL-3.0-or-later
+ * @preserve
+ */
+
+.copy-text-container {
+    padding: var(--app-padding);
+    font-weight: bold;
+    width: fit-content;
+    height: fit-content;
+    background-color: transparent;
+    border: 1px solid var(--app-green);
+    color: var(--app-green);
+    cursor: pointer;
+}
+
+.copy-text-container__title {
+    margin: 0 0 var(--app-padding);
+    float: left;
+    text-align: left;
+    font-weight: bold;
+}
+
+.copy-text-container__text {
+    margin: 0;
+    word-break: break-word;
+    float: left;
+    text-align: left;
+    font-weight: normal;
+}
+
+.copy-text-container__help {
+    margin: var(--app-padding) 0 0;
+    float: right;
+    text-align: right;
+    font-style: italic;
+}

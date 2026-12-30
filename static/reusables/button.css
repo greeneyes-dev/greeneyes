@@ -1,0 +1,51 @@
+/*
+ * SPDX-License-Identifier: AGPL-3.0-or-later
+ * @preserve
+ */
+
+.button {
+    padding: var(--app-padding);
+    font-weight: bold;
+    width: fit-content;
+    height: fit-content;
+    background-color: transparent;
+    border: 1px solid var(--app-green);
+    color: var(--app-green);
+    cursor: pointer;
+    text-align: center;
+}
+
+.button:hover {
+    background-color: var(--app-green);
+    color: var(--bg-color);
+}
+
+.button--destructive {
+    background-color: transparent;
+    border-color: var(--destructive-color);
+    color: var(--destructive-color);
+}
+
+.button--destructive:hover {
+    background-color: var(--destructive-color);
+    color: white;
+}
+
+.button--caution {
+    background-color: transparent;
+    border-color: var(--warning-color);
+    color: var(--warning-color);
+}
+
+.button--caution:hover {
+    background-color: var(--warning-color);
+    color: black;
+}
+
+.button--disabled:hover {
+    cursor: default;
+    background-color: transparent;
+    border: 1px solid var(--app-green);
+    color: var(--app-green);
+    opacity: 0.5;
+}

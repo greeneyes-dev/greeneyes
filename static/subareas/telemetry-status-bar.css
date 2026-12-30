@@ -1,0 +1,40 @@
+/*
+ * SPDX-License-Identifier: AGPL-3.0-or-later
+ * @preserve
+ */
+
+.telemetry-status-bar {
+    display: block;
+    position: relative;
+    width: 100%;
+    height: fit-content;
+    padding: 0;
+    margin: 0 0 var(--app-padding);
+    overflow: hidden;
+    background-color: transparent;
+    color: var(--app-green);
+    list-style: none;
+}
+
+.telemetry-status-bar__item {
+    display: inline-block;
+    width: fit-content;
+    height: 100%;
+    background-color: transparent;
+    color: var(--app-green);
+    padding: var(--app-padding);
+    padding-right: calc(var(--app-padding) * 2.5);
+}
+
+.telemetry-status-bar__item__icon {
+    display: inline-block;
+    height: 2.5em;
+    width: 2.5em;
+    padding: 0;
+    margin-right: var(--app-padding);
+}
+
+.telemetry-status-bar__item__text {
+    display: inline-block;
+    transform: translate(0, -75%);
+}

@@ -1,0 +1,26 @@
+/*
+ * SPDX-License-Identifier: AGPL-3.0-or-later
+ * @preserve
+ */
+
+.tw-gauge-view {
+
+}
+
+.tw-gauge-view .base-telemetry-widget__content-body {
+    display: grid;
+    grid-auto-flow: row dense;
+    grid-template-columns: repeat(auto-fit, minmax(256px, 1fr));
+    gap: var(--app-padding);
+}
+
+.tw-gauge-view .base-telemetry-widget__content-body.tall {
+    grid-auto-flow: column dense;
+    grid-template-rows: repeat(auto-fit, minmax(128px, 1fr));
+    grid-template-columns: none;
+}
+
+.tw-gauge-view__gauge-elem {
+    width: 100%;
+    max-height: 95% !important;
+}
